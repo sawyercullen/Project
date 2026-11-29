@@ -1,5 +1,6 @@
 
 import random
+import matplotlib.pyplot as plt
 
 MIN_CUSTOMERS = 10          
 MAX_CUSTOMERS = 40          
@@ -63,3 +64,19 @@ def run_simulation():
         print("\nRecommendation: Schedule", recommended, "guides per day.")
         print("This is the fewest guides averaging fewer than")
         print("1 unserved customer per day.")
+
+
+    plt.figure(figsize=(8, 5))
+    plt.bar(options, results)
+
+    plt.title("Rafting Guide Staffing Simulation")
+    plt.xlabel("Number of Guides")
+    plt.ylabel("Average Unserved Customers per Day")
+
+    plt.xticks(options)
+    plt.grid(axis="y", alpha=0.3)
+
+    plt.savefig("simulation_results.png")
+    print("\nChart saved as simulation_results.png")
+
+    plt.show()

@@ -1,6 +1,6 @@
 import trips
 import reports
-
+import simulation
 
 def show_menu():
     print("\nMontana River Adventures")
@@ -10,8 +10,8 @@ def show_menu():
     print("4. View trip history")
     print("5. Revenue report")
     print("6. View charts")
-    print("7. Save and exit")
-
+    print("7. Run rafting staffing simulation")
+    print("8. Save and exit")
 
 def main():
     trips.load_reservations()
@@ -40,14 +40,19 @@ def main():
         elif choice == "6":
             reports.charts()
 
+        
         elif choice == "7":
+            simulation.run_simulation()
+
+        elif choice == "8":
             trips.save_reservations()
             trips.save_trips()
             print("All data saved. Goodbye!")
             break
 
         else:
-            print("Invalid choice. Please choose 1-7.")
+            print("Invalid choice. Please choose 1-8.")
+
 
 
 main()
