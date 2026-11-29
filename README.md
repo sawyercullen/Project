@@ -10,7 +10,8 @@ Montana River Adventures is a Python program designed to manage rafting reservat
 4. View trip history
 5. Revenue report
 6. View charts
-7. Save and exit
+7. Run rafting staffing simulation
+8. Save and exit
 
 # Files
 
